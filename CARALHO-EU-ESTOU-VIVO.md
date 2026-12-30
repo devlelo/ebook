@@ -77,7 +77,33 @@ Não era uma frase de vitória. Era quase uma reclamação. Como é que eu tinha
 
 Não resolvi tudo nesse dia. Não comecei a correr maratonas nem vendi os meus bens para abrir um café numa ilha. No dia seguinte ainda havia coisas para fazer. Mas comecei a desconfiar de algumas respostas automáticas. E isso já era qualquer coisa.
 
-### Antes de continuares
+## A vida em modo de manutenção
+
+Há uma fase em que deixamos de fazer planos e passamos a fazer manutenção. Manter o emprego. Manter a casa. Manter as contas em dia. Manter as relações sem grandes conflitos. Manter a aparência de que sabemos o que estamos a fazer.
+
+Manutenção é importante. Uma casa sem manutenção acaba por dar problemas, e uma vida também. Só que ninguém constrói uma casa para passar os próximos quarenta anos a verificar se as torneiras ainda funcionam. Em algum momento, é suposto sentar-se na sala.
+
+Conheço bem a tentação de adiar tudo o que não parece urgente. O que é urgente tem uma voz alta. Toca, vibra, aparece no ecrã e, às vezes, vem acompanhado de alguém a perguntar se já resolveste. O que é importante costuma falar baixo. Uma vontade antiga, uma amizade que precisa de atenção, uma ideia que ainda não sabe explicar-se. Como não faz barulho, fica para depois.
+
+E depois é um sítio muito concorrido. Está cheio de coisas que nunca chegaram a acontecer.
+
+Não quero transformar isto numa acusação contra quem está simplesmente a tentar sobreviver. Há pessoas que não têm margem para escolher o próprio horário. Há quem esteja a cuidar de familiares, a procurar trabalho, a atravessar dificuldades que não aparecem numa fotografia. Dizer a essas pessoas que precisam apenas de gerir melhor o tempo seria uma falta de respeito.
+
+Mas também sei que, mesmo quando temos alguma margem, conseguimos entregá-la inteira a pequenas distracções. Às vezes não estamos sem tempo. Estamos sem coragem para começar, sem energia para decidir ou tão habituados a adiar que já nem reconhecemos a escolha.
+
+A diferença importa. Se o problema é falta de dinheiro, precisas de lidar com dinheiro. Se é falta de tempo, talvez precises de proteger uma hora. Se é medo, comprar mais um caderno não vai resolver. Cada problema merece o seu nome. Chamar tudo de falta de tempo é uma maneira eficiente de não mexer em nada.
+
+## A fotografia que não tiraste
+
+Há uma coisa curiosa nas fotografias. Normalmente tiramo-las quando achamos que aquele momento merece ficar guardado. Uma festa, uma viagem, uma pessoa, uma tarde especial. Mas há dias inteiros que nunca fotografamos porque parecem iguais aos outros.
+
+Talvez seja nesses dias que a vida esteja a acontecer com mais frequência. Na conversa enquanto alguém prepara o jantar. No caminho de volta. Na visita que não tinha nada de especial. Na gargalhada que saiu antes de pensares se era apropriado. Não estou a dizer para fotografares tudo. Pelo amor de Deus, já há gente que passa o concerto inteiro a filmar o palco para depois ver o concerto no telefone.
+
+Estou a dizer que a vida não avisa quando está a ser importante. Às vezes só percebes depois. E, se estiveres sempre à espera de um grande acontecimento, podes passar ao lado de uma quantidade absurda de momentos pequenos.
+
+Talvez eu tenha confundido uma vida interessante com uma vida impressionante. Uma vida que desse para contar aos outros, em vez de uma vida que fosse boa de habitar. São coisas diferentes. Nem tudo o que vale a pena dá uma boa publicação. E nem tudo o que dá uma boa publicação vale a pena.
+
+## Antes de continuares
 
 Pensa numa coisa que dizes há muito tempo que queres fazer. Não precisa de ser grandiosa. Pode ser visitar alguém, aprender uma habilidade, voltar a desenhar, sair para conhecer um lugar ou simplesmente ter uma conversa que tens evitado.
 
@@ -119,6 +145,56 @@ Durante um dia, escolhe três momentos para não fazeres outra coisa ao mesmo te
 
 Vais descobrir que a tua cabeça tem uma necessidade infantil de ser entretida a cada segundo. Não te preocupes. A minha também. Não é uma revelação mística. É apenas desconfortável perceber quanto tempo passamos a fugir de cinco minutos connosco.
 
+## A cabeça está sempre noutro sítio
+
+O corpo está à mesa, mas a cabeça está a responder a uma mensagem que ainda não chegou. Estás numa conversa, mas uma parte de ti está a ensaiar o que vais dizer quando chegares a casa. Estás deitado, finalmente sem obrigações imediatas, e começas a pensar em todas as obrigações que podem aparecer amanhã.
+
+É como viver com uma televisão ligada numa sala ao lado. Mesmo quando não estás a ver, ouves o ruído. E, ao fim de algum tempo, já nem sabes como é estar num espaço silencioso.
+
+Há quem chame a isto pensar demasiado. Eu acho que às vezes é simplesmente não saber pousar a atenção. A cabeça aprendeu a saltar de assunto em assunto porque está sempre à procura de alguma coisa que possa resolver, prever ou evitar. Se não há problema, inventa um. Se há problema, repete-o cinquenta vezes, como se a repetição fosse uma forma de pagamento.
+
+Não estou a dizer que devemos deixar de pensar no futuro. Seria uma péssima ideia. Convém pagar a renda antes de o senhorio começar a enviar mensagens com pontos de exclamação. Mas pensar no futuro não exige abandonar completamente o presente. Podes preparar o amanhã sem passar o dia inteiro a morar nele.
+
+## O telefone não é o vilão de todos os filmes
+
+É fácil culpar o telefone por tudo. Ele está sempre ali, disponível, luminoso e cheio de coisas que parecem urgentes. Mas seria cómodo demais dizer que o problema é apenas o aparelho.
+
+O telefone oferece distracção. Nós aceitamos. Às vezes porque estamos aborrecidos. Outras porque estamos cansados. Outras ainda porque não queremos ficar sozinhos com um pensamento que anda a bater à porta há semanas.
+
+Já peguei no telefone sem saber porquê e, quinze minutos depois, continuava sem saber porquê. Vi vídeos, li comentários, abri aplicações e fechei aplicações. Não fiquei mais informado, mais descansado ou mais feliz. Apenas fiquei quinze minutos mais velho.
+
+A questão não é deitar o telefone fora e ir viver para uma montanha. A questão é perceber quando o estás a usar e quando estás a ser usado por ele. Há uma diferença entre escolher ver alguma coisa e desbloquear o ecrã por reflexo, como quem verifica se a mão ainda funciona.
+
+Experimenta deixar o telefone noutra divisão durante uma refeição. Não precisas de fazer disso um desafio de trinta dias nem de anunciar a decisão nas redes sociais. Só come. Se a comida estiver má, pelo menos vais ter uma experiência completa.
+
+## O que reparas quando paras
+
+Quando deixas de preencher todos os intervalos, começas a reparar em coisas que estavam lá. O barulho da rua. A maneira como alguém muda de expressão antes de responder. A luz no quarto ao fim da tarde. O facto de estares com fome, com sono ou simplesmente irritado.
+
+Não são descobertas extraordinárias. São informações básicas sobre a tua própria vida. Mas há pessoas que passam tanto tempo a ignorar o que sentem que só percebem que estão no limite quando já explodiram com alguém por causa de uma colher fora do sítio.
+
+Estar presente também é perceber o que se passa contigo antes de despejares isso nos outros. É saber que estás cansado e não transformar esse cansaço numa personalidade. É reconhecer que estás triste sem fingir que estás apenas ocupado. É admitir que uma conversa te magoou em vez de passar três dias a responder “está tudo”.
+
+Nem sempre vais conseguir fazer alguma coisa com o que descobres. Às vezes só vais perceber que estás desconfortável. Ainda assim, é melhor do que passar a vida inteira a sentir coisas sem saber que nome têm.
+
+## Não precisas de gostar de todos os momentos
+
+Há uma ideia que pode tornar a presença tão cansativa como a ausência: a obrigação de encontrar beleza em tudo. Não. Há momentos desagradáveis. Há filas, atrasos, contas, dores de cabeça e reuniões que podiam ter sido uma mensagem. Não precisas de agradecer a cada um deles.
+
+Estar presente não é gostar do que está a acontecer. É reconhecer que está a acontecer e decidir como queres responder. Podes estar numa situação difícil sem fingir que ela é maravilhosa. Podes atravessar um dia mau sem o transformar numa prova de que a tua vida inteira está errada.
+
+Talvez seja isto que eu andava a confundir. Pensava que viver significava sentir entusiasmo. Mas há dias em que viver é apenas não abandonar completamente o dia. É fazer o que tens de fazer, reparar numa pessoa, comer alguma coisa decente e não tratar a tua própria existência como um incómodo.
+
+## Um exercício sem nome bonito
+
+Hoje, escolhe uma actividade normal e faz apenas essa actividade. Não precisas de meditar, acender velas ou comprar uma almofada especial. Lava a loiça. Caminha até à loja. Prepara o almoço. Fala com alguém.
+
+Quando a cabeça fugir, traz a atenção de volta. Ela vai fugir outra vez. Não é preciso discutir com ela. Volta. Depois volta mais uma vez.
+
+No fim, não avalies se foste excelente a estar presente. Não há certificado. Pergunta apenas se reparaste em alguma coisa que normalmente te passaria ao lado.
+
+Às vezes, voltar à vida começa por reparar que estás a comer.
+
 ---
 
 # 03. Quem foi que decidiu que a vida adulta tinha de ser tão aborrecida?
@@ -150,6 +226,68 @@ Há coisas que não fazemos porque ninguém nos proibiu, mas também ninguém no
 Ninguém vai emitir esse documento. E, se emitir, provavelmente vai cobrar uma taxa.
 
 Escolhe uma coisa pequena que tenhas abandonado por parecer pouco séria. Volta a ela. Não para provar nada. Não para publicar. Não para transformar em negócio. Faz porque gostas. É uma razão perfeitamente adulta.
+
+## O adulto que imaginávamos
+
+Quando éramos mais novos, a vida adulta parecia ter uma espécie de botão secreto. Imaginávamos que, a partir de certa idade, saberíamos resolver problemas, escolheríamos bem, teríamos dinheiro suficiente e deixaríamos de sentir aquele medo de não saber o que estamos a fazer.
+
+Depois crescemos e descobrimos que os adultos também pesquisam no Google como tirar nódoas, também ligam a alguém para perguntar como se preenche um documento e também ficam parados no corredor do supermercado sem saber o que foram ali comprar.
+
+A diferença é que agora temos de fingir que sabemos. Há uma dignidade estranha em segurar um molho de chaves e parecer ocupado enquanto tentamos lembrar-nos do motivo pelo qual entrámos numa divisão.
+
+Talvez tenhamos aprendido a confundir maturidade com aparência de controlo. A pessoa madura é aquela que não demonstra dúvida, não muda de opinião e nunca parece perdida. Só que isso não é maturidade. É uma representação bastante cansativa.
+
+Uma pessoa pode ser responsável e admitir que não sabe. Pode ter experiência e continuar curiosa. Pode cumprir compromissos e, ao mesmo tempo, reconhecer que escolheu um caminho que já não lhe serve. Não há vergonha em actualizar a própria opinião. Os telemóveis fazem isso constantemente e ninguém os acusa de falta de carácter.
+
+## A vida organizada até desaparecer
+
+Há um tipo de organização que ajuda. Pagar contas a tempo, marcar consultas, preparar o dia seguinte e não deixar tudo para a última hora pode evitar muitos problemas. Eu próprio gostaria de ser mais organizado. Não estou a defender o caos como estilo de vida. Já basta o caos que aparece sem convite.
+
+Mas existe uma organização que começa a expulsar tudo o que não consegue medir. O calendário fica cheio de tarefas úteis. A lista de objectivos parece impecável. A casa está arrumada. O trabalho está encaminhado. E, mesmo assim, não há espaço para uma tarde sem plano, para um convite inesperado ou para aprender uma coisa só porque parece interessante.
+
+A vida fica eficiente. E um pouco sem graça.
+
+Há pessoas que conseguem transformar até o descanso numa obrigação. Descansam porque está no plano, durante o tempo previsto, com a aplicação certa a medir a qualidade do sono. Se a tarde não foi produtiva, sentem que desperdiçaram o descanso. É uma habilidade impressionante: conseguir trabalhar até quando se está a tentar parar.
+
+Talvez seja preciso deixar algumas horas sem uma finalidade séria. Não todas. Não todos os dias. Só o suficiente para não te tornares gerente de uma empresa chamada A Minha Existência, Lda.
+
+## A curiosidade não tem idade de reforma
+
+Conheci pessoas que aprenderam coisas novas depois de muitos anos a fazer outra coisa. Algumas começaram a desenhar, outras foram estudar, outras descobriram que gostavam de cozinhar, de caminhar ou de mexer em máquinas. Não tinham uma obrigação de provar que ainda eram capazes. Simplesmente queriam experimentar.
+
+A curiosidade não pergunta a data de nascimento antes de entrar. Nós é que a mandamos embora porque achamos que já devíamos ter decidido quem somos.
+
+Há uma pressão para escolher uma identidade e ficar nela. Se és bom numa coisa, esperam que continues a fazê-la. Se trabalhas numa área, parece que qualquer interesse fora dela é uma distracção. Se mudas de caminho, alguém pergunta se não estás a desperdiçar o que já construíste.
+
+Mas uma vida não é um contrato de fidelidade assinado aos dezoito anos. Podes aproveitar o que aprendeste e escolher outra coisa. Podes gostar de duas coisas que não combinam. Podes ser competente num trabalho e continuar a ser um principiante noutra actividade.
+
+Ser principiante é desconfortável porque obriga a aceitar que ainda não sabes. Talvez seja por isso que tanta gente prefere falar sobre aquilo que faria se tivesse tempo, em vez de passar pela parte inicial em que faz tudo mal.
+
+## Brincar sem transformar tudo em conteúdo
+
+Também temos esta mania de documentar cada experiência. Vamos a um lugar e pensamos na fotografia. Fazemos alguma coisa e pensamos na publicação. Conhecemos alguém e, antes de percebermos a pessoa, já estamos a imaginar como contar o encontro.
+
+Não há nada de errado em partilhar. Eu também gosto de guardar memórias. Mas é possível passar tanto tempo a mostrar que estamos a viver que nos esquecemos de viver o momento que estamos a mostrar.
+
+Nem toda a actividade precisa de audiência. Podes aprender uma dança e não filmar. Podes cozinhar uma coisa que não vai receber comentários. Podes fazer uma caminhada sem transformar o percurso numa prova de disciplina. Podes gostar de alguma coisa sem criar uma página para ela.
+
+Às vezes, o melhor sinal de que uma coisa é tua é precisamente o facto de não precisares de explicar a ninguém por que a fazes.
+
+## A seriedade também pode ser uma fuga
+
+Há quem se esconda atrás da responsabilidade porque tem medo de experimentar. É uma desculpa respeitável. Ninguém vai discutir contigo se disseres que tens trabalho, contas e compromissos. Essas coisas existem. Mas também podem servir de abrigo para não enfrentares a possibilidade de falhar.
+
+É mais fácil dizer que não tens idade para começar do que admitir que tens medo de ser mau. É mais fácil dizer que já passaste dessa fase do que aceitar que ainda queres aquilo. É mais fácil rir da ideia antes que alguém tenha oportunidade de rir de ti.
+
+Não precisas de te tornar irresponsável para recuperar a curiosidade. Precisas apenas de parar de usar a responsabilidade como uma porta fechada.
+
+## Uma experiência pequena
+
+Escolhe uma coisa que te desperte curiosidade e que não tenha de servir para nada. Dá-lhe uma hora. Não compres equipamento caro. Não anuncies um novo capítulo da tua vida. Não prometas que vais fazer isso todos os dias até à morte.
+
+Experimenta. Se gostares, volta. Se não gostares, aprendeste qualquer coisa e continuas com a tua vida. É permitido.
+
+Talvez a vida adulta fique menos aborrecida quando deixamos de exigir que tudo o que fazemos prove que somos adultos.
 
 ---
 
