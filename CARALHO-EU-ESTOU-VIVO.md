@@ -5,6 +5,34 @@
 
 > Não é um livro sobre descobrir o propósito da vida. É sobre reparar que estás aqui antes que a vida passe inteira sem dar por ti.
 
+## Porque escrevi este livro
+
+Escrevi este livro porque comecei a reparar numa coisa que me irritava: há pessoas que passam anos a preparar-se para viver e, quando finalmente olham para trás, descobriram que passaram esse tempo todo a preparar-se.
+
+Não estou a falar de quem tem responsabilidades, trabalha muito ou atravessa uma fase difícil. A vida real não é um vídeo de trinta segundos em que alguém acorda às cinco da manhã, corre na praia e resolve todos os problemas antes do pequeno-almoço. Há contas para pagar. Há famílias. Há dias em que o dinheiro não chega e outros em que a cabeça simplesmente não ajuda. Fingir que isso não existe seria desonesto.
+
+Estou a falar daquela parte que depende de nós e que, mesmo assim, entregamos sem resistência. A vontade de experimentar. A coragem de começar uma coisa sem saber se vai correr bem. A capacidade de dizer «quero fazer isto» e depois fazer alguma coisa a respeito, em vez de transformar o desejo numa conversa que se repete durante anos.
+
+Eu também conheço essa conversa. «Quando tiver tempo.» «Quando estiver melhor.» «Quando ganhar mais.» «Quando as coisas acalmarem.» É impressionante a quantidade de condições que conseguimos inventar antes de dar um passo. E, quando uma condição desaparece, aparece outra. A vida tem esse péssimo hábito de continuar a apresentar problemas.
+
+Este livro não nasceu porque encontrei uma fórmula secreta. Não encontrei. Nasceu porque decidi deixar de tratar a minha própria vida como um projecto que está sempre em fase de preparação. Comecei a experimentar mais, a aceitar que algumas coisas iam correr mal, a dizer mais vezes que sim ao que me despertava curiosidade e a não transformar cada escolha numa reunião de aprovação dentro da minha cabeça.
+
+Não significa que agora faço tudo o que me apetece. Isso seria uma péssima maneira de gerir a vida e provavelmente acabaria com uma dívida, três discussões e uma história engraçada para contar. Continuo a ter responsabilidades. A diferença é que já não quero usar as responsabilidades como desculpa para abandonar tudo o resto.
+
+Quero que este livro faça consigo aquilo que uma boa conversa às vezes faz: incomodar um bocadinho, fazer rir, mostrar uma coisa que estava mesmo à frente dos olhos e, sobretudo, dar vontade de agir. Não quero que termine a leitura com vinte frases sublinhadas e a mesma vida de sempre. Quero que experimente alguma coisa. Que telefone. Que saia. Que aprenda. Que peça. Que recuse. Que comece. Que faça uma escolha que já devia ter feito.
+
+Vou falar de mim quando a experiência for minha, de outras pessoas quando observar alguma coisa que merece ser contada e de si quando chegar a altura de deixar de assistir à própria vida como se fosse a vida de outra pessoa.
+
+Não precisa de concordar comigo em tudo. Aliás, espero que não. Leia, discorde, pense, experimente e tire as suas próprias conclusões. Só não use a discordância como mais uma desculpa para ficar exactamente no mesmo sítio.
+
+O título é uma frase, mas também é um aviso.
+
+Caralho, eu estou vivo.
+
+E seria uma pena passar por isto tudo sem participar.
+
+---
+
 ---
 
 ## Nota de abertura — Não estou a dar lições a ninguém
