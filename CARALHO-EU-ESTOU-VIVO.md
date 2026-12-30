@@ -745,6 +745,46 @@ Uma conversa boa. Um almoço com alguém. Uma coisa que fizeste com as mãos. Um
 
 Talvez a vida não tenha de ser uma história perfeita. Talvez baste que seja tua.
 
+## A obrigação de explicar tudo
+
+Há dias em que alguma coisa corre mal e, antes mesmo de percebermos o que sentimos, começamos a procurar uma lição. O que é que isto veio ensinar? Porque é que aconteceu comigo? Qual é o propósito disto? Às vezes as perguntas ajudam. Outras vezes são uma tentativa de tornar a dor mais organizada, como se ela ficasse menos pesada depois de receber um título.
+
+Nem tudo precisa de ter acontecido por uma razão. Há acidentes, injustiças, coincidências e escolhas erradas. Há coisas boas que acontecem sem aviso e coisas más que não trazem qualquer sabedoria escondida. Podemos aprender depois, mas isso não significa que o acontecimento tenha sido enviado para nos ensinar.
+
+Não quero retirar significado às experiências. Quero apenas deixar de exigir que cada uma delas apresente um relatório.
+
+## A história que contamos sobre nós
+
+Gostamos de pensar que a nossa vida segue uma linha coerente. Primeiro aconteceu isto, depois aquilo, e tudo nos trouxe até aqui. Quando contamos a história, escolhemos os momentos que parecem ligar-se. Deixamos de fora as decisões sem sentido, as coincidências e as vezes em que simplesmente não sabíamos o que estávamos a fazer.
+
+A narrativa pode ajudar-nos a compreender. Mas também pode prender-nos. Se decidiste que és “a pessoa que nunca termina nada”, cada projecto interrompido passa a ser uma prova. Se acreditas que és alguém que não tem sorte, começas a reparar apenas nas situações que confirmam isso. A história torna-se uma espécie de filtro que escolhe o que podes ver.
+
+Talvez possas contar a tua história de outra maneira. Não para inventar uma versão bonita, mas para deixar espaço à mudança. Fizeste escolhas de que não gostas. Tiveste fases difíceis. Também acertaste algumas vezes. Nada disso precisa de definir tudo o que vem a seguir.
+
+## Nem toda a dor melhora alguém
+
+Há frases que parecem consolar, mas chegam cedo demais. “Tudo acontece por uma razão.” “O que não mata fortalece.” “Um dia vais agradecer por isto.” Talvez algumas pessoas encontrem conforto nelas. Outras precisam apenas de alguém que reconheça que aquilo dói.
+
+Não é obrigatório agradecer a uma perda, a uma humilhação ou a uma fase injusta. Não precisas de transformar sofrimento em currículo. Podes querer que uma coisa nunca tivesse acontecido e, ainda assim, continuar a construir uma vida depois dela.
+
+Se alguma aprendizagem surgir, ótimo. Se não surgir, não falhaste o exercício. A dor não é um curso obrigatório.
+
+## O sentido pode ser construído, não descoberto
+
+Talvez passemos demasiado tempo à procura de um sentido escondido, como se a vida tivesse uma mensagem escrita numa parede e nós estivéssemos a olhar para o lado errado. E se o sentido também fosse uma coisa que construímos nas relações, nos compromissos e nas escolhas pequenas?
+
+Não precisa de ser uma missão enorme. Pode ser cuidar de alguém, fazer um trabalho com honestidade, aprender uma coisa, criar algo, participar numa comunidade ou simplesmente tentar não tornar o dia de outra pessoa pior. Não são respostas universais. São possibilidades humanas.
+
+O que dá sentido à vida de uma pessoa pode não fazer sentido para outra. Isso não torna uma delas menos válida.
+
+## A paz de não saber
+
+Há perguntas para as quais talvez não tenhas resposta agora. Podes viver com elas sem fingir que resolveste tudo. Podes mudar de opinião. Podes atravessar uma fase sem saber como a vais descrever mais tarde.
+
+Nem sempre precisas de encontrar uma conclusão. Às vezes, basta saber o que tens diante de ti e tratar disso com alguma honestidade.
+
+Talvez a vida não tenha de fazer sentido o tempo inteiro. Talvez seja suficiente que, de vez em quando, faça sentido estares aqui, com alguém, a fazer uma coisa que importa.
+
 ---
 
 # 11. Conheci pessoas que estavam vivas. Foi estranho.
@@ -768,6 +808,54 @@ Não precisas de abandonar ninguém para conhecer gente nova. Mas precisas de sa
 É fácil desejar amigos curiosos, generosos e disponíveis. Mais difícil é ser essa pessoa. Faz perguntas. Aparece. Escuta. Convida. Não transformes cada relação numa troca de favores.
 
 A vida fica maior quando deixas de tratar as pessoas como cenário.
+
+## Pessoas que não estão apenas a cumprir horário
+
+Há pessoas que fazem perguntas e esperam pela resposta. Parece básico, mas já é uma raridade em algumas conversas. Há pessoas que se lembram de um detalhe que contaste semanas antes. Que aparecem quando dizem que vão aparecer. Que conseguem estar contigo sem transformar cada silêncio numa emergência.
+
+Não são pessoas perfeitas. Também se irritam, falham compromissos e têm dias em que não querem falar com ninguém. Mas há nelas uma espécie de disponibilidade. Não estão sempre a tentar chegar ao próximo assunto, ao próximo lugar ou à próxima tarefa.
+
+Quando passas muito tempo a viver em modo de manutenção, encontrar alguém assim pode parecer estranho. A pessoa não está a fazer nada extraordinário. Está apenas presente. E tu percebes que tinhas começado a considerar isso uma qualidade rara.
+
+## A conversa que não serve para nada
+
+Nem todas as conversas precisam de resolver um problema. Às vezes falamos para conhecer melhor alguém, para rir, para recordar uma coisa antiga ou para passar algum tempo juntos. Não há uma conclusão. Ninguém sai com três tarefas e um plano de execução.
+
+Estamos tão habituados a medir utilidade que até as relações podem começar a parecer reuniões. Falamos com alguém porque precisamos de alguma coisa, porque temos uma notícia ou porque existe um assunto pendente. Quando não há motivo prático, deixamos o contacto para depois.
+
+Mas uma amizade não pode viver apenas de assuntos urgentes. Precisa também de espaço para o banal. Uma mensagem sem pedido. Um convite sem ocasião especial. Uma visita curta. Uma conversa que começa numa coisa absurda e acaba numa memória que não sabias que precisavas de recordar.
+
+## As pessoas que nos devolvem perguntas
+
+Há pessoas que nos fazem pensar sem tentar dar lições. Perguntam o que andamos a fazer, o que nos entusiasma, por que deixámos aquela ideia, se ainda gostamos daquilo. Não perguntam para fiscalizar. Perguntam porque estão interessadas.
+
+Às vezes, uma pergunta dessas mostra-nos que já não falamos de certas coisas há muito tempo. Não porque deixaram de importar, mas porque nos habituámos a falar apenas do que precisa de ser resolvido.
+
+Também podemos ser essa pessoa. Não é preciso ter respostas extraordinárias. Basta ouvir sem transformar a experiência do outro numa oportunidade para contar uma história nossa. Às vezes, a melhor coisa que podes oferecer é atenção sem pressa.
+
+## A companhia também exige trabalho
+
+É fácil dizer que queremos pessoas presentes. Mais difícil é aparecer quando estamos cansados, lembrar datas, pedir desculpa, aceitar diferenças e não desaparecer sempre que uma relação deixa de ser conveniente.
+
+Não estou a defender que mantenhas todas as relações. Há relações que fazem mal e limites que precisam de ser respeitados. Mas há também amizades que se perdem não por causa de uma grande discussão, mas por uma sucessão de pequenos silêncios que ninguém tenta interromper.
+
+Se alguém importa, demonstra isso de uma forma que a pessoa consiga reconhecer. Não basta pensar com carinho e esperar que o outro receba a mensagem por telepatia. A tecnologia ainda não chegou a esse ponto. Felizmente, porque já temos problemas suficientes.
+
+## Sair do próprio centro
+
+Quando estamos demasiado concentrados nos nossos problemas, as outras pessoas tornam-se personagens secundárias. O que dizem é avaliado pelo efeito que tem em nós. O tempo delas parece sempre disponível. As dificuldades delas ficam para depois das nossas.
+
+Estar vivo também é perceber que existe um mundo inteiro fora da nossa cabeça. Há pessoas com histórias que não conhecemos, preocupações que não vemos e alegrias que não têm nada a ver connosco. A curiosidade pode começar por perguntar e escutar.
+
+Não precisas de conhecer toda a gente. Precisas apenas de não passar por todos como se fossem parte da decoração.
+
+## Faz o convite
+
+Pensa numa pessoa com quem gostavas de falar. Não esperes por uma ocasião perfeita. Envia uma mensagem simples. Propõe um café, uma caminhada, uma chamada. Se não puder, combina outra altura. Se não responder, não transformes isso imediatamente numa sentença sobre o teu valor.
+
+E quando estiveres com a pessoa, tenta estar lá. Não para fazer uma fotografia que prove que tens amigos. Para viver aquele tempo com alguém.
+
+Talvez seja isso que estas pessoas me ensinaram sem saber: a vida não fica mais viva apenas quando fazemos coisas extraordinárias. Também fica mais viva quando deixamos de tratar as pessoas como tarefas adiadas.
 
 ---
 
@@ -796,6 +884,60 @@ Tenho, pelo menos, uma certeza: não quero passar o resto da vida à espera de c
 Caralho, eu estou vivo.
 
 Não é uma promessa de que tudo vai correr bem. É um lembrete de que ainda estou aqui, com a oportunidade e a responsabilidade de participar.
+
+E tu também estás.
+
+## Não houve música de fundo
+
+Eu gostava de dizer que, depois de perceber tudo isto, a minha vida mudou completamente. Seria um final bonito. Também seria mentira.
+
+Continuo a falhar. Continuo a adiar. Ainda há dias em que faço tudo em piloto automático e só percebo quando já está escuro. A diferença é que agora reconheço melhor o que está a acontecer. Nem sempre consigo mudar, mas já não consigo fingir que não vejo.
+
+Talvez seja isso que significa estar vivo: não estar permanentemente feliz, inspirado ou cheio de energia. É estar presente o suficiente para perceber quando estás a desaparecer e tentar voltar.
+
+## Não precisas de te tornar noutra pessoa
+
+Há uma indústria inteira a tentar convencer-nos de que a mudança começa quando substituímos a pessoa que somos por uma versão mais disciplinada, mais bonita, mais rica, mais produtiva e aparentemente incapaz de ter um dia mau.
+
+Eu não quero essa versão. Primeiro, porque não sei onde se compra. Segundo, porque suspeito que ela também tem problemas, só que publica fotografias melhores.
+
+Não precisas de te odiar para mudar. Podes reconhecer que tens hábitos que te prejudicam sem transformar isso numa guerra contra ti próprio. Podes querer melhorar e continuar a tratar-te como uma pessoa, não como um projecto defeituoso.
+
+A mudança que dura costuma ter menos espectáculo. Uma conversa que finalmente tiveste. Um limite que começaste a respeitar. Uma tarefa que deixaste de adiar. Uma escolha que repetiste até deixar de parecer tão estranha. Ninguém precisa de aplaudir.
+
+## Não confundas recaída com regresso ao início
+
+Vais voltar a fazer algumas coisas que prometeste abandonar. Vais passar tempo demais no telefone. Vais aceitar um compromisso que não querias. Vais adiar uma tarefa importante e depois ficar irritado contigo. Talvez tenhas uma semana em que pareça que nada mudou.
+
+Isso não apaga o que aprendeste. Um dia mau não transforma todos os dias anteriores numa mentira. Não precisas de esperar pela próxima segunda-feira, pelo próximo mês ou pelo próximo ano para recomeçar. Podes voltar no momento em que reparares.
+
+A ideia de começar de novo pode ser muito mais simples do que imaginamos. Não exige uma declaração. Às vezes é só fechar uma aplicação, pedir desculpa, abrir o documento ou sair de casa.
+
+## A vida não te deve uma versão cinematográfica
+
+Talvez nunca tenhas uma grande história de transformação. Talvez a tua vida continue a ser composta por trabalho, compras, tarefas, pessoas, pequenas alegrias e problemas que aparecem quando já estavas a pensar noutra coisa.
+
+Isso não significa que falhaste. Nem toda a vida precisa de parecer extraordinária quando é contada. Há uma dignidade nas vidas comuns, nas pessoas que cuidam umas das outras, que fazem o que podem e encontram algum espaço para gostar do mundo.
+
+Não quero desprezar os sonhos grandes. Quero apenas deixar de desprezar os dias normais enquanto espero por eles.
+
+## O que ainda quero fazer
+
+Há pessoas a quem quero ligar. Lugares onde quero ir. Coisas que quero aprender. Há projectos que talvez nunca terminem e ideias que ainda não sei explicar. Não tenho um plano perfeito para tudo isso.
+
+Também há coisas que já não quero. Algumas expectativas que carreguei durante anos talvez nem fossem minhas. Alguns caminhos que pareciam obrigatórios perderam o sentido. Ainda estou a perceber o que fica e o que pode ir embora.
+
+Acho que faz parte. Não preciso de transformar cada mudança numa grande revelação. Posso simplesmente admitir que já não quero a mesma coisa.
+
+## Ainda estou aqui
+
+Tenho uma vida que não está resolvida. Há dias bons e dias em que a única conquista é ter chegado ao fim sem piorar muito as coisas. Continuo a aprender a estar presente, a escolher melhor e a não entregar todo o meu tempo ao que faz mais barulho.
+
+Não escrevi este livro para te dizer que encontrei a saída. Escrevi porque comecei a desconfiar que estava a passar ao lado de alguma coisa importante e não queria continuar a fingir que não reparava.
+
+Caralho, eu estou vivo.
+
+Não é uma promessa de que tudo vai correr bem. É um lembrete de que ainda estou aqui, com a oportunidade e a responsabilidade de participar. Não preciso de fazer tudo hoje. Mas também não quero passar os próximos anos a adiar a minha própria vida.
 
 E tu também estás.
 
