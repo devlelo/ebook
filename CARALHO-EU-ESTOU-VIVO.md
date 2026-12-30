@@ -23,143 +23,111 @@ Se encontrares alguma verdade aqui, leva-a contigo. Se encontrares uma mentira, 
 
 # 01. Acho que morri e esqueceram-se de me avisar.
 
-## Uma terça-feira perfeitamente normal
+## A vida não pode ser só isto
 
-Não houve um acidente. Ninguém me telefonou com uma notícia terrível. Não acordei num hospital, não vi uma luz ao fundo de um corredor e, até onde sei, nenhum familiar organizou o meu funeral sem me consultar.
+Há dias em que chegas ao fim da noite e percebes que não fizeste nada de que te vás lembrar com gosto.
 
-Foi uma terça-feira.
+Trabalhaste, estudaste, trataste de assuntos, respondeste a mensagens, viste vídeos, reclamaste do trânsito ou do calor, falaste com duas ou três pessoas e, quando finalmente te deitaste, o dia já acabou. Amanhã começa tudo outra vez.
 
-O tipo de terça-feira que não merece sequer ser distinguida das outras. Acordei, peguei no telefone antes de me levantar e fiquei ali a percorrer coisas que não tinham qualquer relação comigo. Um vídeo de alguém a cozinhar, uma discussão entre duas pessoas que nunca conheci, uma fotografia de um lugar onde provavelmente nunca iria. Passei por uma notícia, voltei atrás para ler os comentários e, quando dei por mim, já tinha esquecido o que estava à procura.
+E atenção: não estou a dizer que trabalhar é mau ou que temos de andar todos por aí à procura de aventuras. Há contas para pagar. Há responsabilidades. Há dias em que a única coisa que queremos é chegar a casa, tomar banho e ficar quietos. Isso é normal.
 
-Levantei-me porque tinha de me levantar. Fiz o que havia para fazer. Respondi a uma mensagem com um «já trato disso», embora ainda não soubesse quando. Numa conversa, ri-me no sítio certo. Mais tarde, alguém perguntou-me como estava.
+Mas, às vezes, olhas para a tua rotina e pensas: espera lá, é só isto que eu vou fazer durante os próximos anos?
 
-— Está tudo bem.
+A pergunta assusta um bocado. Não porque a vida tenha de ser espectacular todos os dias, mas porque há coisas que gostavas de fazer e já nem te lembras da última vez que tentaste. Há pessoas com quem querias estar. Há lugares que gostavas de conhecer. Há ideias que continuam na tua cabeça há tanto tempo que já parecem parte da mobília.
 
-Disse aquilo com a facilidade de quem sabe o código de desbloqueio do próprio telefone.
+E tu continuas a dizer que um dia vais tratar disso.
 
-Não estava propriamente mal. Esse era o problema. Se estivesse mal, talvez conseguisse apontar para alguma coisa. Havia um motivo, um acontecimento, uma ferida com nome. Mas não. O dia tinha corrido como tantos outros. Não havia uma tragédia para explicar aquela sensação de não ter estado presente.
+Um dia vais começar a treinar. Um dia vais aprender aquela habilidade. Um dia vais visitar aquela pessoa. Um dia vais tirar um tempo para ti. Um dia vais fazer alguma coisa diferente.
 
-À noite, tentei lembrar-me de uma coisa de que tivesse gostado naquele dia. Não precisava de ser extraordinária. Uma conversa, uma comida boa, uma gargalhada, qualquer coisa. Fiquei a procurar na memória como quem procura uma chave numa casa desarrumada.
+Esse dia tem uma agenda muito cheia. Nunca aparece.
 
-Lembrei-me de tarefas. Lembrei-me de mensagens. Lembrei-me de uma coisa que tinha ficado por resolver.
+## Quando foi que começámos a adiar tudo?
 
-Do dia, propriamente dito, quase nada.
+Lembro-me de como, quando somos mais novos, parece que há imensas coisas para experimentar. Queremos aprender, sair, conhecer pessoas, fazer disparates, descobrir o que gostamos. Nem sempre temos dinheiro ou liberdade, mas temos vontade.
 
-Foi uma constatação ridícula. Eu tinha passado o dia inteiro dentro da minha própria vida e, no fim, parecia não ter recibo de presença.
+Depois começamos a ouvir que precisamos de ser responsáveis. E precisamos mesmo. Só que, em algum momento, confundimos ser responsável com deixar de fazer tudo aquilo que não é obrigatório.
 
-## O funcionário do próprio corpo
+Se não dá dinheiro, fica para depois. Se não ajuda na carreira, não vale a pena. Se não temos a certeza de que vai correr bem, mais vale nem tentar. Se estamos cansados, cancelamos. Se aparece uma oportunidade, pensamos tanto que ela acaba por passar.
 
-O corpo, entretanto, tinha cumprido o contrato.
+Aos poucos, a vida fica cheia de coisas que temos de fazer e quase vazia de coisas que queremos fazer.
 
-Levou-me de um lado para o outro, comeu, bebeu água, falou com pessoas e executou uma quantidade razoável de movimentos. Não apresentou queixa. Se houvesse uma avaliação de desempenho, provavelmente receberia uma boa nota.
+O pior é que nos habituamos. Quando alguém pergunta o que temos feito, falamos do trabalho, dos estudos, das dificuldades e das coisas que precisamos de resolver. E está tudo certo. Mas será que não há mais nada?
 
-Eu é que não sabia muito bem onde tinha estado.
+Não precisas de viajar para outro país, comprar uma mota ou pedir demissão para provar que estás vivo. Às vezes basta voltares a fazer uma coisa de que gostavas. Ou começares uma coisa que sempre tiveste curiosidade de experimentar.
 
-Comecei a desconfiar de uma coisa: talvez seja possível manter uma vida em funcionamento sem participar verdadeiramente nela. Como uma loja que abre todos os dias, paga aos funcionários, recebe mercadoria e fecha à hora certa, mas cujo dono já não se lembra por que motivo abriu a porta.
+E não precisas de transformar isso num grande projecto. Podes aprender a cozinhar melhor sem abrir um restaurante. Podes jogar futebol sem pensar em ser profissional. Podes desenhar mal durante meses. Podes aprender uma música e nunca a publicar. Nem tudo tem de servir para alguma coisa.
 
-A loja não está abandonada. Há movimento. Há facturas. Há clientes. Só falta alguém perguntar se ainda vale a pena estar ali.
+## O problema de esperar pela altura certa
 
-Durante muito tempo, achei que crescer era isto. Aprender a funcionar. Deixar de esperar que os dias fossem interessantes. Perceber que a maior parte das coisas não dá vontade de fazer e fazê-las mesmo assim. Tornar-se uma pessoa fiável, alguém que não desaparece quando há problemas, que trata das suas obrigações e não precisa de ser lembrado de tudo.
+Há uns tempos, dei por mim a pensar em quantas coisas ficam paradas à espera de melhores condições.
 
-Não há nada de errado nisso. Aliás, seria bom se mais pessoas cumprissem aquilo que prometem. O mundo já tem problemas suficientes sem acrescentarmos gente que diz «estou a chegar» quando ainda está a escolher os sapatos.
+Quando tiver dinheiro. Quando tiver tempo. Quando comprar um computador melhor. Quando terminar este trabalho. Quando estiver mais preparado. Quando a situação melhorar.
 
-Mas há uma diferença entre ser responsável e viver como se a responsabilidade fosse a única razão para existir.
+Algumas dessas razões são legítimas. Não vou dizer a alguém que está sem dinheiro para ir fazer uma viagem. Nem vou fingir que todos temos o mesmo tempo livre. Há obstáculos que não desaparecem com pensamento positivo.
 
-A certa altura, comecei a imaginar que a vida verdadeira estava do outro lado de alguma coisa. Do outro lado do curso. Do outro lado do emprego. Do outro lado das dívidas. Do outro lado de uma fase complicada. Quando essa fase terminasse, finalmente teria tempo para as coisas que queria. O problema é que cada fase terminava e aparecia outra, normalmente com mais tarefas e menos dinheiro.
+Mas também há coisas que usamos como desculpa. E sabemos disso.
 
-A vida estava sempre prestes a começar. Era muito pontual nesse atraso.
+Às vezes, não começamos porque temos medo de fazer mal. Outras vezes, porque não queremos que os outros nos vejam a tentar. Queremos aparecer já bons, já preparados, já com resultados. Só que ninguém começa assim.
 
-## A frase que resolve tudo e não resolve nada
+Pensa numa pessoa que sabe tocar guitarra. Em algum momento, ela tocou mal. Pensa em alguém que fala bem em público. Em algum momento, essa pessoa ficou nervosa, esqueceu-se do que ia dizer ou falou depressa demais. Pensa em alguém que tem um negócio. Em algum momento, teve de aprender a lidar com clientes, erros e decisões que não correram bem.
 
-«Agora não dá.»
+Nós vemos o resultado e esquecemo-nos do início.
 
-É uma frase útil. Não estou a brincar. Há momentos em que não dá mesmo. Quando falta dinheiro, quando alguém depende de ti, quando estás doente, quando o trabalho não espera, quando tens de escolher entre duas coisas importantes e nenhuma delas é a que querias fazer. A vida não é uma folha em branco onde podemos escrever o que nos apetece.
+E depois ficamos à espera de estar prontos. Prontos para quê, exactamente? Para começar sem passar pela parte em que ainda não sabemos fazer?
 
-O problema começa quando «agora não dá» deixa de descrever uma situação e passa a ser a resposta oficial para tudo.
+Essa parte não dá para saltar.
 
-Não dá para visitar aquela pessoa. Não dá para aprender aquilo. Não dá para terminar o projecto. Não dá para sair um pouco. Não dá para descansar sem culpa. Não dá para experimentar porque ainda falta qualquer coisa. Não dá para começar porque o momento não é ideal.
+## Faz alguma coisa que não esteja na tua lista de obrigações
 
-E, como a frase parece razoável, raramente a interrogamos.
+Quero propor uma coisa simples. Não é um desafio de trinta dias, não precisas de comprar nada e não tens de publicar o resultado.
 
-Há desculpas que chegam vestidas de pessoas sérias. Trazem uma pasta, falam de prioridades e usam palavras como «fase», «planeamento» e «mais para a frente». Algumas têm razão. Outras estão apenas a proteger-nos de uma possibilidade bastante humilhante: tentar uma coisa e descobrir que não somos bons nela.
+Escolhe uma coisa que gostavas de fazer e marca um momento para a fazer. Um momento real. Não «qualquer dia». Não «quando der». Escolhe uma tarde, uma hora ou até vinte minutos.
 
-É mais confortável dizer que ainda não chegou o momento do que admitir que temos medo de começar. O momento não discute connosco. O medo, esse, faz perguntas.
+Se queres voltar a desenhar, pega numa folha. Se queres aprender a editar vídeos, abre o programa e começa por um tutorial. Se queres visitar alguém, manda a mensagem e combina. Se queres conhecer um lugar perto de casa, vê como podes chegar lá. Se queres fazer exercício, começa com o que tens e com o que consegues.
 
-Não escrevo isto como alguém que deixou de adiar. Continuo a ter uma relação muito criativa com o amanhã. Consigo colocar lá dentro tarefas que não caberiam numa semana inteira. O amanhã, coitado, já deve ter pedido transferência.
+Não precisas de fazer tudo hoje. Só precisas de deixar de tratar o teu desejo como se fosse uma coisa sem importância.
 
-Mas comecei a reparar no preço de deixar tudo para depois. Não é apenas a coisa que fica por fazer. É a pessoa que vamos deixando de ser enquanto esperamos.
+E, por favor, não transformes isto numa competição. Não precisas de acordar às quatro da manhã, correr dez quilómetros e ler cinquenta páginas antes do pequeno-almoço. Se isso funciona para alguém, óptimo. Mas não é a única maneira de viver melhor.
 
-## O desaparecimento não faz barulho
+Às vezes, vinte minutos bem aproveitados já são uma diferença enorme.
 
-Imaginamos que perder a própria vida seria uma coisa dramática. Uma grande decisão, uma queda, uma mudança tão evidente que até os vizinhos notariam. Na prática, pode ser muito mais discreto.
+## Também podes divertir-te sem ganhar nada com isso
 
-É não telefonar porque estás cansado e depois deixar passar três meses. É guardar uma ideia num bloco de notas e nunca mais a abrir. É dizer que não gostas de sair, quando na verdade já te habituaste a recusar convites. É deixar de tocar num instrumento, de desenhar, de jogar à bola, de cozinhar por prazer ou de fazer qualquer coisa que não tenha uma utilidade imediata.
+Há uma pergunta que me parece cada vez mais estranha: «Mas isso serve para quê?»
 
-Não há um dia em que assinas um documento a dizer: «A partir de hoje, vou deixar de ter curiosidade.» A coisa vai acontecendo. Primeiro parece temporária. Depois torna-se hábito. Mais tarde, quando alguém pergunta se ainda gostas daquela actividade, respondes «já não tenho tempo», como se o tempo tivesse sido o único responsável.
+Nem tudo precisa de servir para alguma coisa.
 
-Também há uma espécie de vergonha em admitir que queremos coisas que não sabemos justificar. Queremos aprender uma língua sem precisar dela no trabalho. Queremos visitar um lugar só porque vimos uma fotografia. Queremos fazer uma coisa mal feita, só para descobrir como é. Mas aprendemos a apresentar os nossos desejos como projectos com retorno esperado.
+Uma pessoa pode passar uma tarde a jogar com os amigos e pronto. Pode sair para comer qualquer coisa sem estar a celebrar uma conquista. Pode aprender a dançar só porque gosta da música. Pode comprar um livro e lê-lo sem ter de retirar cinco lições para melhorar a produtividade.
 
-Se não dá dinheiro, não conta. Se não melhora o currículo, é perda de tempo. Se não pode ser publicado, será que aconteceu?
+Nem tudo tem de virar negócio, conteúdo ou oportunidade.
 
-É uma maneira estranha de viver: transformar cada vontade numa entrevista de emprego.
+Claro que é bom ter objectivos. É bom querer ganhar mais, construir alguma coisa, melhorar de vida e ajudar a família. Mas se cada actividade tiver de produzir dinheiro ou algum resultado visível, quando é que simplesmente aproveitamos?
 
-## A pergunta que não me deixou em paz
+Conheço aquela vontade de fazer tudo valer a pena. Mas também acho que precisamos de deixar algumas coisas serem apenas boas. Sem relatório no fim. Sem fotografia para provar que aconteceu. Sem a obrigação de contar aos outros.
 
-Não houve uma revelação luminosa. Houve uma pergunta que apareceu num momento banal e ficou por ali, a incomodar.
+Há momentos que são nossos. E já chega.
 
-Se os próximos cinco anos fossem iguais aos últimos, eu ficaria satisfeito?
+## Não precisas de mudar de vida inteira
 
-Não perguntei se seria rico, famoso ou bem-sucedido. Não perguntei se teria resolvido todos os problemas. Perguntei apenas se queria repetir a mesma vida, com os mesmos adiamentos, as mesmas conversas por ter e as mesmas promessas feitas em silêncio.
+Talvez estejas a ler isto e a pensar que a tua situação não permite grandes mudanças. Tudo bem. Não vou fingir que uma frase num livro resolve problemas reais.
 
-A resposta veio depressa. Isso foi o pior.
+Se tens de trabalhar, trabalha. Se tens responsabilidades com a família, leva-as a sério. Se estás a tentar sair de uma situação difícil, concentra-te nisso. Não tens de abandonar o que é importante para provar que estás a viver.
 
-Porque, quando uma resposta demora, ainda podemos fingir que estamos a pensar. Quando chega imediatamente, já não há muito espaço para negociar.
+Mas tenta não desaparecer completamente no meio dessas obrigações.
 
-Não significa que eu pudesse mudar tudo no dia seguinte. Havia responsabilidades, limites e coisas que não dependiam apenas de mim. Não acordei no dia seguinte com uma nova personalidade. Continuei a ter preguiça, dúvidas e tarefas desagradáveis. A diferença foi ter deixado de considerar normal a ideia de passar anos sem perguntar se estava a gostar de estar vivo.
+Liga àquela pessoa. Aprende uma coisa nova. Sai um pouco quando puderes. Volta a uma actividade de que gostavas. Faz planos que não sejam apenas contas para pagar. E, quando tiveres oportunidade, aceita um convite sem precisares de analisar todas as razões para ficar em casa.
 
-A frase surgiu quase como uma reclamação:
+Não esperes que a vida fique perfeita. Provavelmente não vai ficar. Vai haver sempre alguma coisa por resolver. Se esperares que tudo esteja no lugar para começares a aproveitar, vais passar muito tempo à espera.
 
-Caralho, eu estou vivo.
+Eu não tenho uma fórmula para isto. Continuo a ter dias em que adio coisas e noites em que penso que podia ter aproveitado melhor o tempo. Mas já não quero aceitar que isso seja a minha vida inteira.
 
-Não era «consegui». Não era «venci». Era mais parecido com alguém que encontra uma carta importante debaixo de uma pilha de publicidade e percebe que a deixou ali durante meses.
+Quero ter histórias para contar que não sejam apenas sobre problemas que resolvi. Quero experimentar coisas, conhecer pessoas, aprender, falhar, rir-me de algumas decisões e, de vez em quando, fazer alguma coisa só porque me apetece.
 
-## Não era preciso deitar a vida fora
+Afinal, estou vivo. Não quero passar o tempo todo a comportar-me como se estivesse apenas à espera de começar.
 
-Há uma resposta exagerada que aparece sempre que falamos de mudar. Largar tudo. Ir embora. Despedir-se. Vender o que temos. Começar do zero. Como se a única prova de que estamos insatisfeitos fosse destruir a vida que já construímos.
+E tu? O que é que tens vontade de fazer há tanto tempo que já te habituaste a adiar?
 
-Eu não queria fazer isso. E, para ser sincero, nem sequer sabia para onde iria.
-
-Queria perceber se havia espaço para mim dentro dos dias que já tinha. Se podia continuar a cumprir responsabilidades sem entregar cada minuto a elas. Se conseguia voltar a fazer coisas sem precisar de transformar todas numa oportunidade. Se podia estar com alguém sem olhar para o telefone a cada intervalo. Se ainda era possível ter uma tarde que não precisasse de justificar a sua existência.
-
-A pergunta não era «como é que fujo daqui?». Era «como é que volto a estar aqui?».
-
-Há uma diferença enorme.
-
-Às vezes, a mudança possível é pequena e pouco fotogénica. Marcar uma visita. Abrir aquele ficheiro. Caminhar por uma rua diferente. Dizer que não podes assumir mais uma tarefa. Admitir que estás cansado em vez de fingir entusiasmo. Guardar meia hora para uma coisa que não vai produzir absolutamente nada.
-
-Não resolve a vida inteira. Nem tem de resolver. Talvez o problema seja precisamente termos passado a exigir que cada gesto resolva a vida inteira.
-
-## A primeira coisa que fiz foi reparar
-
-No dia seguinte, a vida continuou. O telefone tocou. Havia mensagens. Havia coisas para tratar. Ninguém suspendeu as obrigações porque eu tinha tido uma crise filosófica na noite anterior.
-
-Mas reparei.
-
-Reparei que estava a comer depressa, sem necessidade. Reparei que tinha uma mensagem de alguém a quem queria responder com calma e que andava a empurrá-la para a frente. Reparei que estava a dizer «qualquer dia combinamos» a uma pessoa com quem, na verdade, queria combinar alguma coisa. Reparei que tinha aberto uma aplicação sem saber porquê.
-
-Não transformei cada reparação numa missão. Algumas coisas ficaram exactamente como estavam. Outras mudaram um pouco. O mais importante foi perceber que eu podia observar a minha rotina sem a tratar como uma lei.
-
-Talvez seja aqui que o livro começa de verdade. Não numa grande decisão, nem numa lista de hábitos para cumprir durante trinta dias. Começa quando deixas de responder automaticamente à pergunta «como estás?» e tentas descobrir a resposta antes de a dizer.
-
-Pode ser que estejas bem. Pode ser que estejas cansado. Pode ser que estejas a atravessar uma fase que não se resolve com uma caminhada e uma frase bonita. Não precisas de fingir que tudo está óptimo para reconhecer que ainda há coisas que gostarias de viver.
-
-Eu não voltei à vida de uma vez. Nem sei se alguém volta.
-
-Só comecei a desconfiar que tinha passado demasiado tempo a funcionar sem perguntar se ainda estava presente.
-
-E, por enquanto, essa desconfiança já me pareceu um bom começo.
-
----
+Não precisas de responder ao livro. Responde a ti. E depois escolhe uma coisa. Uma só. Começa por aí.
 
 # 02. Acordar todos os dias não é propriamente viver.
 
