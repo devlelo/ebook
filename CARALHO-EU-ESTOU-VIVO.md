@@ -319,6 +319,46 @@ Não precisas de colocar tudo acima de tudo. Precisas de parar de fingir que aqu
 
 Escolhe uma coisa e dá-lhe um espaço real na semana. Pequeno, mas real. Se não cabe em lado nenhum, talvez não seja prioridade neste momento. Isso pode doer, mas é melhor do que viver a dizer que queres uma coisa que nunca escolhes.
 
+## O que digo e o que faço
+
+Há uma maneira muito simples de descobrir o que valorizamos: observar onde colocamos o nosso tempo quando ninguém está a avaliar-nos. Não é uma medida perfeita. Há dias em que estamos tão cansados que a única coisa possível é ficar quieto. Há responsabilidades que não podem ser empurradas para amanhã. Mas, ao longo de meses, os nossos hábitos contam uma história que as nossas declarações nem sempre confirmam.
+
+Digo que quero escrever, mas espero por uma noite em que esteja inspirado. Digo que quero aprender, mas passo mais tempo a escolher o curso do que a estudar. Digo que quero estar mais perto de certas pessoas, mas respondo às mensagens quando já passaram três dias. Depois fico surpreendido porque a vida não mudou. É quase como plantar uma cadeira e ficar à espera de uma mangueira.
+
+Não acho que isto aconteça por falta de vontade. Às vezes queremos mesmo. Só que querer uma coisa e estar disposto a organizar a vida à volta dela são duas actividades diferentes. A primeira é agradável. A segunda exige escolhas e, normalmente, alguma renúncia.
+
+## A agenda não mente, mas também não conta tudo
+
+Uma agenda cheia pode significar que tens responsabilidades importantes. Também pode significar que aceitaste tudo por medo de desiludir alguém. Pode mostrar que estás a construir alguma coisa ou que não sabes dizer não. O calendário mostra onde foste, mas não explica por que aceitaste ir.
+
+Há compromissos que assumimos por hábito. Continuamos a participar em coisas que já não fazem sentido porque temos receio de parecer ingratos, preguiçosos ou difíceis. Às vezes, a nossa agenda é uma colecção de decisões antigas que nunca voltámos a questionar.
+
+Não estou a sugerir que abandones compromissos sempre que te apetecer. Isso seria uma forma infantil de liberdade. Estou a dizer que podes rever. Podes conversar. Podes explicar que já não consegues assumir determinada tarefa. Podes deixar de prometer presença em todo o lado e começar a estar verdadeiramente presente em alguns lugares.
+
+## O sonho também tem uma parte aborrecida
+
+Gostamos de imaginar o resultado. O livro pronto, o negócio a funcionar, o corpo mais forte, a viagem feita, a relação recuperada. Raramente imaginamos a terça-feira normal que existe no meio disso tudo. A repetição, os erros, a aprendizagem lenta, as pequenas tarefas que não dão vontade de tirar fotografias.
+
+Talvez seja por isso que esperamos tanto pelo momento certo. A fantasia é confortável; o trabalho real tem uma quantidade pouco elegante de tentativas falhadas.
+
+Se queres aprender uma língua, haverá dias em que vais repetir palavras básicas. Se queres criar alguma coisa, haverá versões que não vais mostrar a ninguém. Se queres melhorar uma relação, haverá conversas difíceis e pedidos de desculpa que não resolvem tudo imediatamente. O sonho não elimina o trabalho. Dá-lhe uma razão, quando continua a fazer sentido.
+
+## Não transformes a culpa num plano
+
+Sentir culpa por não fazeres o que queres não é o mesmo que aproximares-te daquilo que queres. Podes passar uma noite inteira a chamar-te preguiçoso e continuar exactamente no mesmo lugar. A culpa dá a sensação de que estás a tratar do assunto, mas muitas vezes é só mais uma forma de adiar.
+
+Em vez de fazeres uma lista enorme de tudo o que devias mudar, escolhe uma acção pequena que caiba na semana real que tens. Não na semana imaginária em que ninguém te telefona, não há imprevistos e acordas com energia de anúncio. Na semana que existe.
+
+Se só tens vinte minutos, começa com vinte. Se esta semana não dá, escolhe uma data concreta para a próxima. Se o objectivo exige dinheiro que não tens, procura a parte que podes preparar sem gastar. Não é uma solução mágica. É uma maneira de parar de discutir com a realidade e começar a trabalhar com ela.
+
+## Uma pergunta menos confortável
+
+Se alguém olhasse apenas para a forma como passas os teus dias, conseguiria adivinhar o que dizes ser importante para ti?
+
+Não respondas depressa. Talvez a resposta seja sim. Talvez estejas a fazer um trabalho difícil para sustentar alguém que amas. Talvez estejas a estudar porque queres abrir uma possibilidade que ainda não existe. Talvez a tua prioridade neste momento seja simplesmente atravessar uma fase complicada. Isso também conta.
+
+Mas, se a resposta for não, não precisas de te insultar. Precisas de decidir se queres continuar assim. Uma prioridade não é aquilo que colocas numa frase bonita. É aquilo a que tentas dar lugar, mesmo quando o dia não colabora.
+
 ---
 
 # 05. O medo de fazer figura de parvo está a arruinar a tua vida.
@@ -349,6 +389,56 @@ Começa por uma situação pequena em que normalmente te esconderias. Faz a perg
 
 O mundo não precisa de mais uma pessoa a proteger cuidadosamente a própria imagem. Precisa de pessoas que façam coisas.
 
+## A opinião dos outros tem renda grátis
+
+Há pessoas que nem sequer sabem que têm um papel importante nas nossas decisões. Um comentário que fizeram há anos continua a mandar. Um olhar que talvez nem tenha significado nada tornou-se uma regra. Uma piada numa sala qualquer convenceu-nos de que era melhor não voltar a tentar.
+
+É impressionante a quantidade de espaço que conseguimos oferecer a pessoas que provavelmente já se esqueceram do assunto. Elas seguiram com a vida. Nós continuamos a fazer reuniões internas sobre o que disseram.
+
+Claro que a opinião dos outros pode ter valor. Há críticas que nos ajudam a melhorar. Há pessoas cuja experiência merece ser ouvida. Não precisamos de fingir que somos imunes ao que pensam. A questão é escolher quem tem direito a influenciar as nossas decisões. Nem toda a pessoa que fala merece um lugar no conselho de administração da tua vida.
+
+## A comparação muda as regras
+
+Quando começas a comparar o teu início com o meio do caminho de outra pessoa, qualquer tentativa parece ridícula. Vês alguém a falar com confiança e esqueces que talvez tenha passado anos a gaguejar. Vês um trabalho bem feito e não vês as primeiras versões. Vês o resultado e imaginas que o processo foi igualmente bonito.
+
+Depois olhas para o que estás a fazer agora, ainda desajeitado, e decides que não tens talento. É uma comparação injusta, mas a cabeça não costuma pedir autorização antes de tirar conclusões.
+
+A única comparação que pode ajudar é aquela que te mostra o que aprendeste e o que ainda precisas de praticar. O resto costuma ser entretenimento com consequências emocionais.
+
+## A primeira versão é uma coisa feia
+
+Quase tudo o que vale a pena aprender tem uma fase em que pareces pior do que gostarias. A primeira tentativa de falar uma língua soa estranha. O primeiro desenho não corresponde ao que imaginaste. A primeira apresentação tem pausas esquisitas. O primeiro projecto tem problemas que só descobres depois de o usar.
+
+Isto não é um defeito do processo. É o processo.
+
+Mesmo assim, tratamos a primeira versão como se fosse uma declaração pública sobre a nossa capacidade. Se não sair bem, concluímos que não nascemos para aquilo. Não consideramos a hipótese mais óbvia: ainda não sabemos fazer.
+
+Há uma diferença enorme entre “não consigo” e “ainda não consigo fazer isto bem”. A primeira fecha a conversa. A segunda deixa espaço para aprender.
+
+## Ser visto enquanto aprendes
+
+Talvez o que assuste não seja falhar. Seja falhar à frente de alguém. Em privado, podes tentar dez vezes e ninguém fica a saber. Quando mostras o trabalho, a tentativa deixa de estar protegida.
+
+Não tens de mostrar tudo a toda a gente. Podes aprender em silêncio, pedir opinião a uma pessoa de confiança e escolher quando estás pronto para apresentar alguma coisa. Mas cuidado para não usares a preparação como esconderijo permanente. Há sempre mais um vídeo para ver, mais um livro para ler e mais uma ferramenta para instalar.
+
+Em algum momento, precisas de pôr a coisa no mundo. Não perfeita. Apenas suficientemente feita para receber uma resposta real.
+
+## O que acontece se rirem?
+
+Podem rir. Não vou prometer que toda a gente será simpática. Há pessoas que fazem comentários desagradáveis porque não sabem conversar de outra maneira, e há quem use o erro alheio como entretenimento. Isso existe.
+
+Mas pergunta: e depois? Vais continuar a viver? Vais continuar a aprender? Vais encontrar pessoas que não fazem disso um espectáculo? Na maioria das situações, sim.
+
+Não precisas de gostar da possibilidade de ser criticado. Só precisas de perceber que a crítica não é automaticamente uma ordem para parar.
+
+## Escolhe uma vergonha suportável
+
+Não comeces pela coisa que pode colocar a tua segurança em risco ou destruir algo importante. Começa por uma situação pequena: fazer uma pergunta numa aula, mostrar um desenho, publicar um trabalho, pedir ajuda, ir sozinho a um lugar onde querias ir.
+
+Depois repara no que acontece de verdade, não no filme que a tua cabeça produziu antes. Talvez alguém nem repare. Talvez alguém ajude. Talvez corra mal e tu descubras que consegues sobreviver a isso.
+
+A confiança pode vir depois. Não precisas de a esperar à porta.
+
 ---
 
 # 06. Um dia destes não existe.
@@ -374,6 +464,52 @@ Se queres fazer alguma coisa, escolhe quando vais dar o primeiro passo. Não qua
 O adiamento não cobra tudo de uma vez. Cobra em pequenas parcelas: uma oportunidade, uma conversa, uma experiência, uma versão tua que nunca conheceste.
 
 Há coisas que podem esperar. Há outras que não. O problema é que usamos a mesma desculpa para ambas.
+
+## A promessa que nunca precisa de cumprir
+
+“Um dia destes” é uma expressão muito conveniente. Não tem data, não exige preparação e nunca chega atrasada. Podes usá-la para quase tudo: vou visitar a minha avó, vou começar a estudar, vou pedir desculpa, vou procurar outro emprego, vou aprender a nadar. É uma agenda sem compromissos e, por isso mesmo, está sempre cheia.
+
+O futuro imaginário tem uma vantagem: nele somos pessoas muito decididas. Acordamos cedo, tratamos das tarefas, temos disciplina e ainda sobra tempo para fazer exercício. O problema é que esse futuro nunca precisa de lidar com a realidade de hoje. Não tem cansaço, trânsito, falta de dinheiro ou mensagens inesperadas.
+
+A pessoa que vai fazer tudo isso continua a ser tu. Não vai aparecer uma versão melhor equipada, com mais coragem e menos problemas, só porque o calendário mudou.
+
+## Preparar também pode ser adiar
+
+Há uma forma de procrastinação que usa roupa de trabalho. Pesquisas, listas, cursos, ferramentas, planos, cadernos novos. Tudo parece produtivo porque estás perto da actividade. Mas estar perto não é o mesmo que fazê-la.
+
+Podes passar semanas a comparar aplicações para escrever e não escrever uma página. Podes ver dezenas de vídeos sobre exercício e não fazer uma flexão. Podes estudar estratégias de negócio sem falar com um único cliente. A preparação tem valor quando te aproxima da acção. Quando se torna um substituto, é apenas adiamento com melhor apresentação.
+
+Eu gosto de preparar. Gosto da sensação de que estou a organizar o terreno. Às vezes é mesmo necessário. Outras vezes estou só a tentar evitar a parte em que posso descobrir que não sou tão bom como imaginava.
+
+## O tamanho do primeiro passo
+
+Muitas vezes, o começo parece impossível porque estamos a imaginar o projecto inteiro. Pensamos no livro completo, no curso terminado, no negócio a funcionar, na mudança de vida. É muita coisa para uma terça-feira.
+
+Mas não precisas de fazer o projecto inteiro numa terça-feira. Precisas de fazer a primeira parte. Abrir o documento e escrever um parágrafo. Caminhar dez minutos. Enviar uma mensagem. Marcar a consulta. Guardar algum dinheiro. Fazer a chamada.
+
+Um passo pequeno não resolve tudo, mas muda a relação que tens com a tarefa. Deixa de ser uma ideia que visitas mentalmente e passa a ser uma coisa que começaste.
+
+## Há adiamentos que são decisões
+
+Nem tudo o que adias é importante. Às vezes estás a dizer não, mas não queres assumir a palavra. Não queres fazer aquele curso. Não queres aceitar o convite. Não queres continuar naquele projecto. Em vez de decidir, deixas a coisa suspensa.
+
+Isso mantém uma porta aberta na tua cabeça e ocupa espaço. Talvez seja mais honesto admitir que não queres. Ou que não queres agora. Uma decisão pode ser revista, mas pelo menos deixa de fingir que está prestes a acontecer.
+
+Também há coisas que não podes fazer neste momento. Falta dinheiro, falta tempo, falta autorização, falta uma condição concreta. Não precisas de fingir que tudo depende da tua atitude. Mas podes distinguir o que está bloqueado do que está apenas por começar.
+
+## O calendário não é um inimigo
+
+Escolher uma data pode parecer pouco romântico. Mas é uma forma de respeitar a tua intenção. Se queres encontrar alguém, combina. Se queres estudar, reserva o horário. Se queres começar um projecto, decide quando vais fazer a primeira versão.
+
+Não precisas de preencher cada minuto. Aliás, deixa margem para a vida real, que tem o hábito irritante de aparecer sem consultar a agenda. Só não deixes tudo para uma altura vaga em que supostamente terás mais energia e menos problemas.
+
+## Faz antes de te sentires pronto
+
+Estar pronto é uma sensação difícil de medir. Às vezes significa que tens os recursos necessários. Outras vezes significa apenas que já não estás tão assustado. Se esperares por ausência total de medo, podes esperar muito tempo.
+
+Começa quando tiveres condições razoáveis, não condições perfeitas. Aprende durante o caminho. Corrige o que estiver errado. Se descobrires que não era aquilo que querias, também ganhaste informação.
+
+Um dia destes não existe. Existe hoje, que pode ser complicado, limitado e pouco inspirador. Ainda assim, é o único dia em que podes começar alguma coisa.
 
 ---
 
