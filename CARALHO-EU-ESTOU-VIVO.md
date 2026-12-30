@@ -539,6 +539,46 @@ Talvez não possas mudar de emprego agora. Talvez não possas reduzir horas. Ain
 
 Não esperes pelo fim de semana para seres uma pessoa.
 
+## O trabalho ocupa mais do que o horário
+
+Há trabalhos que terminam quando sais do local. E há trabalhos que continuam contigo, sentados no banco ao teu lado, durante o caminho para casa. Continuam à mesa, durante o jantar. Aparecem quando tentas dormir e lembram-te de uma coisa que ficou por fazer. Às vezes nem precisas de gostar muito do trabalho para ele ocupar a cabeça. Basta saberes que amanhã vais voltar.
+
+O horário oficial nem sempre mostra o custo inteiro. Há o tempo de preparação, o transporte, a recuperação do cansaço e aquela parte em que já estás em casa, mas ainda não conseguiste regressar a ti. Quando alguém pergunta se tens tempo livre, a resposta pode ser tecnicamente sim. Tens duas horas. Só não tens energia para fazer grande coisa com elas.
+
+Isto não significa que trabalhar seja errado. Significa que o trabalho tem custos para além dos que aparecem no recibo. E convém reconhecê-los antes de começares a chamar preguiça a tudo o que sentes.
+
+## O orgulho de estar sempre ocupado
+
+Estar ocupado tornou-se uma espécie de prova de valor. Quando alguém pergunta como estás, respondemos que estamos cheios de trabalho. Quase parece que dizer “tenho tido tempo” é confessar uma falha moral.
+
+Mas estar ocupado não é o mesmo que ser importante. Uma pessoa pode passar o dia inteiro a resolver assuntos que não mudam nada. Pode responder a tudo e não avançar em nada. Pode estar tão disponível para os pedidos dos outros que deixa de estar disponível para a própria vida.
+
+Também há trabalho que é invisível: cuidar de alguém, tratar da casa, procurar emprego, estudar, tentar manter as contas em ordem. Nem toda a gente tem um emprego com horário e crachá. E nem todo o cansaço pode ser medido pelo número de horas num escritório.
+
+## O descanso não é um prémio por bom comportamento
+
+Há uma maneira de falar do descanso como se fosse uma recompensa que só merecemos depois de produzir o suficiente. Primeiro trabalha, depois descansa. Primeiro resolve tudo, depois aproveita. Primeiro põe a vida em ordem, depois senta-te.
+
+Só que tudo nunca fica resolvido. Quando terminas uma tarefa, aparece outra. Quando pagas uma conta, chega a próxima. Se o descanso depender do fim das obrigações, vai ficar marcado para uma data que ninguém consegue confirmar.
+
+Descansar não é fugir das responsabilidades. É uma das condições para conseguires lidar com elas sem te transformares numa pessoa que responde mal a toda a gente e depois culpa o mundo pelo próprio mau humor.
+
+## O domingo à noite
+
+Há uma tristeza particular em perceber que o fim de semana está a acabar antes de teres conseguido sentir que começou. No sábado tentas recuperar o sono, tratar da casa, fazer compras, encontrar alguém e resolver o que ficou pendente. No domingo, olhas para a hora e começas a preparar mentalmente a segunda-feira.
+
+Talvez não possas mudar o trabalho já. Mas podes observar o que está a tornar os teus dias tão estreitos. Há tarefas que podem ser simplificadas? Há pedidos que podes recusar? Há uma conversa que precisas de ter? Há alguma possibilidade de procurar outra função, estudar uma competência ou organizar uma transição com cuidado?
+
+Não te vou dizer para te despedires amanhã. A coragem sem plano pode deixar-te com uma história inspiradora e uma conta por pagar. Mas também não precisas de tratar a situação actual como se fosse a única vida possível.
+
+## Uma vida que não começa às sextas-feiras
+
+Tenta guardar um momento durante a semana que não seja apenas preparação para o fim de semana. Pode ser uma refeição com alguém, meia hora de leitura, exercício, uma caminhada ou simplesmente chegar a casa e não abrir imediatamente outra lista de tarefas.
+
+Não vai resolver a estrutura do teu trabalho. Não vai pagar as contas. Mas lembra-te de que ainda existe alguma coisa tua no meio do horário.
+
+E, se a tua situação é tão exigente que nem esse pequeno espaço existe, não uses este capítulo para te culpar. Usa-o para reconhecer que precisas de apoio, de mudança ou de condições melhores. O problema nem sempre se resolve com organização individual. Às vezes o problema é mesmo o trabalho.
+
 ---
 
 # 08. Não precisas de transformar tudo numa oportunidade de negócio.
@@ -562,6 +602,52 @@ Não precisas de justificar cada hora com produtividade. Não és uma fábrica.
 A vida não é uma folha de cálculo. Há experiências que não melhoram o currículo, não aumentam seguidores e não abrem portas. Ainda bem.
 
 Protege pelo menos uma coisa que fazes apenas porque gostas. Se um dia quiseres transformá-la em trabalho, decide isso depois. Não mates a brincadeira antes de ela começar.
+
+## Quando o prazer ganha um chefe
+
+Lembro-me de uma altura em que parecia que toda a gente tinha descoberto uma maneira de ganhar dinheiro com qualquer coisa. A pessoa gostava de fazer bolos e já estava a pensar na marca. Gostava de treinar e queria vender planos. Gostava de escrever e começou a procurar como transformar aquilo num produto digital. Até descansar parecia uma oportunidade para criar conteúdo sobre produtividade.
+
+Não há nada de errado em ganhar dinheiro com uma habilidade. Aliás, se tens uma coisa que sabes fazer e alguém está disposto a pagar por ela, pode ser uma boa oportunidade. O problema começa quando a possibilidade de ganhar dinheiro se torna a única maneira de justificar uma actividade.
+
+De repente, já não podes gostar de desenhar sem pensar em clientes. Já não podes cozinhar sem calcular margem. Já não podes aprender uma música sem imaginar um vídeo. O hobby ganha um chefe, e esse chefe és tu, provavelmente com uma folha de cálculo aberta.
+
+## Nem tudo precisa de escalar
+
+A linguagem dos negócios entrou em lugares onde não foi convidada. Falamos de optimizar, escalar, converter e rentabilizar como se cada parte da vida fosse uma pequena empresa. Até as relações parecem ser avaliadas pelo retorno que oferecem.
+
+Mas há actividades que não precisam de crescer. Um grupo de amigos que se encontra para jogar não precisa de virar uma comunidade paga. Uma pessoa que faz pão para a família não precisa de abrir uma padaria. Um desenho pode ficar numa gaveta. Uma caminhada pode terminar sem fotografia, estatística ou publicação.
+
+O valor de uma coisa não desaparece por ela não gerar receita. Às vezes o valor é precisamente não ter de gerar receita.
+
+## O risco de transformar gosto em obrigação
+
+Quando começas a ganhar dinheiro com algo de que gostas, a relação muda. Passas a ter prazos, expectativas, clientes e dias em que não tens vontade. Isso não é necessariamente mau. Pode ser o preço de construir um trabalho que aprecias. Mas é importante saber que a actividade já não é exactamente a mesma.
+
+O que fazias quando querias pode tornar-se aquilo que tens de fazer. O prazer pode continuar, mas agora divide espaço com a responsabilidade. E, se a actividade era o teu único lugar de descanso, podes acabar sem esse lugar.
+
+Talvez seja saudável manter uma coisa que não está à venda. Um espaço onde podes ser medíocre, mudar de ideias, fazer uma pausa e não dar explicações a ninguém.
+
+## A pergunta do dinheiro
+
+Se precisas de ganhar dinheiro, não há vergonha nisso. A vida material importa. Pagar as contas, ajudar a família e construir alguma segurança são motivos legítimos. Não precisas de fingir que o dinheiro não interessa para parecer uma pessoa profunda.
+
+Mas pergunta a ti próprio se estás a escolher uma oportunidade porque ela faz sentido ou porque tens medo de que qualquer tempo não monetizado seja tempo perdido. São motivações diferentes.
+
+Também podes decidir que uma actividade vai ser trabalho e outra vai continuar a ser prazer. Podes cozinhar para vender e reservar uma receita só para ti. Podes trabalhar com design e desenhar sem cliente. Podes escrever profissionalmente e manter um caderno onde ninguém vai avaliar o texto.
+
+## O direito de fazer uma coisa mal
+
+Quando tudo pode ser publicado, vendido ou avaliado, fica difícil experimentar sem vergonha. Começamos a evitar actividades em que somos principiantes porque não queremos mostrar resultados fracos.
+
+Mas há uma liberdade enorme em fazer uma coisa mal e continuar. Tocar um instrumento sem audiência. Aprender a pintar sem procurar aprovação. Jogar só para jogar. Fazer uma receita que talvez não fique boa.
+
+Não tens de ser bom em tudo. Não tens de transformar cada curiosidade numa competência vendável. Podes ser apenas uma pessoa a passar algum tempo com uma coisa de que gosta.
+
+## Guarda uma coisa fora do mercado
+
+Escolhe uma actividade que não precisa de produzir dinheiro, estatuto ou conteúdo. Protege algum tempo para ela. Se um dia quiseres mudar a relação que tens com essa actividade, pensa nisso com calma. Não deixes que a pressão de rentabilizar tudo decida por ti.
+
+O mercado já tem bastante espaço na nossa vida. Não precisa de ficar também com todos os nossos domingos.
 
 ---
 
@@ -588,6 +674,52 @@ O problema não é arrepender-te de uma tentativa. É passar anos a imaginar com
 Escolhe uma coisa que possas experimentar sem colocar a tua segurança ou a de outra pessoa em risco. Define um período, começa e observa. Não precisas de prometer que será para sempre.
 
 Às vezes a decisão mais inteligente é parar de exigir que uma experiência prove o seu valor antes de acontecer.
+
+## A decisão perfeita está a atrasar-te
+
+Há decisões que merecem tempo. Mudar de cidade, aceitar uma dívida, terminar uma relação, deixar um emprego sem alternativa ou assumir um compromisso grande exige cuidado. Não quero que confundas este capítulo com a ideia de que pensar é perder tempo.
+
+Mas também há decisões pequenas que tratamos como se fossem irreversíveis. Escolher uma aula, experimentar um desporto, publicar um texto, visitar um lugar, falar com alguém, começar um projecto de fim de semana. Passamos semanas a analisar possibilidades que podiam ser testadas numa tarde.
+
+Queremos saber se vamos gostar antes de experimentar. Queremos saber se vai resultar antes de começar. Queremos saber se vamos continuar interessados daqui a três anos. É uma quantidade impressionante de informação para exigir a uma coisa que ainda nem aconteceu.
+
+## O arrependimento não é sempre um desastre
+
+Fomos ensinados a evitar o arrependimento como se fosse uma doença. Mas há arrependimentos diferentes. Existe o arrependimento de ter feito uma escolha sem pensar, ignorando consequências previsíveis. E existe o arrependimento de ter tentado algo razoável e descoberto que não era para nós.
+
+O segundo pode ser desconfortável, mas traz informação. Agora sabes que não gostas daquela actividade, que aquela ideia não funciona ou que aquele caminho não combina contigo. Não precisas de transformar cada experiência numa vitória para ela ter servido para alguma coisa.
+
+Também não precisas de insistir só porque já começaste. Mudar de opinião não apaga o esforço anterior. Às vezes continuar é coragem. Outras vezes é apenas dificuldade em admitir que já chega.
+
+## Faz uma experiência, não uma promessa eterna
+
+Uma forma de diminuir o peso de uma decisão é tratá-la como uma experiência com limites. Em vez de dizer “vou fazer isto para sempre”, diz “vou experimentar durante um mês”. Em vez de gastar muito dinheiro logo no início, procura uma forma simples de testar. Em vez de abandonar tudo, cria uma transição.
+
+Isto não serve para todas as escolhas. Há compromissos que não podem ser tratados como uma subscrição que cancelas quando te aborreces. Mas em muitas situações, um teste pequeno permite aprender sem colocar tudo em risco.
+
+A pergunta deixa de ser “tenho a certeza de que isto é o caminho certo?” e passa a ser “qual é a maneira responsável de descobrir se isto faz sentido?”. É uma pergunta muito mais útil.
+
+## O medo disfarçado de análise
+
+Às vezes, quando estou a pensar demasiado numa coisa, gosto de acreditar que estou a ser cuidadoso. Pode ser verdade. Mas também pode ser medo com vocabulário técnico.
+
+Analiso cenários, procuro opiniões, comparo ferramentas, faço contas e volto a comparar. No fim, tenho mais separadores abertos e a mesma decisão por tomar. A pesquisa deixou de esclarecer e começou a proteger-me da possibilidade de falhar.
+
+Há um momento em que precisas de reconhecer que já tens informação suficiente para o próximo passo. Não para o resultado final. Apenas para o próximo passo.
+
+## Não confundas impulso com coragem
+
+Fazer essa coisa não significa agir sem pensar. Se uma decisão pode prejudicar alguém, comprometer a tua segurança ou colocar em risco aquilo de que dependem outras pessoas, pára e avalia. A espontaneidade não paga as consequências por ti.
+
+Mas, se o risco é limitado e podes corrigir o caminho, talvez estejas a pedir garantias que ninguém pode dar. Faz a experiência. Assume que podes mudar de ideias. Aprende a distinguir uma escolha séria de uma escolha que só parece séria porque tens medo de ser visto a tentar.
+
+## O que fica por fazer
+
+Quando olhas para trás, algumas das coisas de que mais te lembras não foram decisões perfeitas. Foram convites aceites, conversas iniciadas, viagens feitas com pouco planeamento, projectos que começaram pequenos. Nem todos correram bem. Alguns foram uma confusão. Mas aconteceram.
+
+Também há coisas que não fizeste e que continuam a aparecer na memória. Não para te castigar, mas para te lembrar que a vida não fica suspensa enquanto esperas por certeza.
+
+Não precisas de dizer sim a tudo. Só precisas de parar de dizer não automaticamente para proteger uma versão de ti que nunca passa pela experiência de viver.
 
 ---
 
