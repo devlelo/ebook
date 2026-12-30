@@ -5,33 +5,54 @@
 
 > Não é um livro sobre descobrir o propósito da vida. É sobre reparar que estás aqui antes que a vida passe inteira sem dar por ti.
 
-## Porque escrevi este livro
+## POR QUE EU ESCREVI ESTE LIVRO?
 
-Escrevi este livro porque comecei a reparar numa coisa que me irritava: há pessoas que passam anos a preparar-se para viver e, quando finalmente olham para trás, descobriram que passaram esse tempo todo a preparar-se.
+Vou começar com uma pergunta simples: de que adianta estar vivo se você passa a maior parte do tempo apenas a cumprir tarefas?
 
-Não estou a falar de quem tem responsabilidades, trabalha muito ou atravessa uma fase difícil. A vida real não é um vídeo de trinta segundos em que alguém acorda às cinco da manhã, corre na praia e resolve todos os problemas antes do pequeno-almoço. Há contas para pagar. Há famílias. Há dias em que o dinheiro não chega e outros em que a cabeça simplesmente não ajuda. Fingir que isso não existe seria desonesto.
+Não estou a falar de trabalhar, estudar, pagar contas ou cuidar da família. Isso faz parte da vida. Alguém tem de pagar a internet, e infelizmente ainda não inventaram uma maneira de convencer o senhorio a aceitar boas intenções como renda.
 
-Estou a falar daquela parte que depende de nós e que, mesmo assim, entregamos sem resistência. A vontade de experimentar. A coragem de começar uma coisa sem saber se vai correr bem. A capacidade de dizer «quero fazer isto» e depois fazer alguma coisa a respeito, em vez de transformar o desejo numa conversa que se repete durante anos.
+Estou a falar de outra coisa.
 
-Eu também conheço essa conversa. «Quando tiver tempo.» «Quando estiver melhor.» «Quando ganhar mais.» «Quando as coisas acalmarem.» É impressionante a quantidade de condições que conseguimos inventar antes de dar um passo. E, quando uma condição desaparece, aparece outra. A vida tem esse péssimo hábito de continuar a apresentar problemas.
+Estou a falar daquela pessoa que tem vontade de aprender uma coisa nova, mas nunca começa. Que quer conhecer lugares, mas passa anos a dizer que um dia vai. Que tem uma ideia guardada no telefone há tanto tempo que já podia ter criado uma pasta chamada «projectos que nunca saíram da cabeça».
 
-Este livro não nasceu porque encontrei uma fórmula secreta. Não encontrei. Nasceu porque decidi deixar de tratar a minha própria vida como um projecto que está sempre em fase de preparação. Comecei a experimentar mais, a aceitar que algumas coisas iam correr mal, a dizer mais vezes que sim ao que me despertava curiosidade e a não transformar cada escolha numa reunião de aprovação dentro da minha cabeça.
+E o mais curioso é que, quando alguém pergunta como está a vida, a resposta costuma ser: «Está tudo bem. Na correria.»
 
-Não significa que agora faço tudo o que me apetece. Isso seria uma péssima maneira de gerir a vida e provavelmente acabaria com uma dívida, três discussões e uma história engraçada para contar. Continuo a ter responsabilidades. A diferença é que já não quero usar as responsabilidades como desculpa para abandonar tudo o resto.
+Na correria para onde, exactamente?
 
-Quero que este livro faça consigo aquilo que uma boa conversa às vezes faz: incomodar um bocadinho, fazer rir, mostrar uma coisa que estava mesmo à frente dos olhos e, sobretudo, dar vontade de agir. Não quero que termine a leitura com vinte frases sublinhadas e a mesma vida de sempre. Quero que experimente alguma coisa. Que telefone. Que saia. Que aprenda. Que peça. Que recuse. Que comece. Que faça uma escolha que já devia ter feito.
+Eu também já passei tempo demais a funcionar no automático. Acordar, resolver o que apareceu, responder mensagens, trabalhar, distrair-me um pouco e dormir. No dia seguinte, a mesma programação. Não havia uma tragédia. Não havia sequer um grande problema para apontar. Havia apenas uma sucessão de dias ocupados em que eu quase nunca escolhia o que fazer com eles.
 
-Vou falar de mim quando a experiência for minha, de outras pessoas quando observar alguma coisa que merece ser contada e de si quando chegar a altura de deixar de assistir à própria vida como se fosse a vida de outra pessoa.
+Até que comecei a desconfiar de uma coisa: talvez não me faltasse tempo para viver. Talvez eu estivesse a entregar todo o tempo disponível a coisas que nem sequer eram tão importantes.
 
-Não precisa de concordar comigo em tudo. Aliás, espero que não. Leia, discorde, pense, experimente e tire as suas próprias conclusões. Só não use a discordância como mais uma desculpa para ficar exactamente no mesmo sítio.
+E foi aí que comecei a mudar algumas coisas.
 
-O título é uma frase, mas também é um aviso.
+Não comprei uma passagem só de ida para Bali. Não pedi demissão num acesso de coragem. Não vendi tudo para viver numa carrinha. Calma. A vida não é um anúncio de curso online.
 
-Caralho, eu estou vivo.
+Comecei de maneira bem menos cinematográfica. Quando queria aprender alguma coisa, procurava uma forma de começar com o que tinha. Quando queria falar com alguém, deixava de ensaiar a mensagem durante três dias e simplesmente escrevia. Quando aparecia uma ideia, tentava fazer uma primeira versão em vez de passar semanas a imaginar como seria quando estivesse perfeita.
 
-E seria uma pena passar por isto tudo sem participar.
+Também comecei a reservar tempo para coisas que não precisavam de dar dinheiro. Sim, eu sei. Parece uma ideia revolucionária num mundo em que até descansar precisa de ser produtivo. Mas experimente fazer alguma coisa só porque tem vontade. É possível que descubra que ainda gosta de estar vivo.
 
----
+Algumas tentativas correram bem. Outras foram uma bela porcaria. Fiz coisas sem jeito, perdi tempo com ideias que não deram em nada e percebi que, em certas situações, a minha capacidade de complicar era muito maior do que a minha capacidade de executar. Mas comecei. E isso mudou a maneira como olhava para os meus dias.
+
+É por isso que escrevi este livro.
+
+Não para lhe vender a imagem de um homem que descobriu o segredo da existência. Não tenho esse segredo. Escrevi porque comecei a perceber que a vida fica muito maior quando deixamos de esperar por condições perfeitas para participar nela.
+
+E há uma coisa que reparei quando comecei a prestar atenção às pessoas à minha volta: muita gente não está propriamente sem sonhos. Está cheia deles. O problema é que os sonhos ficam sempre para depois. A pessoa fala, planeia, guarda vídeos, envia publicações para si própria e até compra um caderno novo para organizar a mudança. Depois chega segunda-feira e tudo continua igual.
+
+Não estou a gozar com essas pessoas. Conheço bem esse mecanismo. Às vezes, o ser humano consegue transformar uma tarefa de dez minutos num projecto de investigação com orçamento, calendário e comité de aprovação.
+
+Mas chega uma altura em que é preciso fazer alguma coisa.
+
+Este livro vai falar de mim, porque não faz sentido escrever sobre mudança sem contar o que comecei a mudar. Vai falar de outras pessoas, porque há comportamentos que se repetem em todo o lado. E vai falar consigo, porque não quero que fique apenas a observar a vida dos outros.
+
+Não precisa de concordar com tudo. Não precisa de transformar cada página numa regra. Leia, pense, discorde se for o caso. Mas experimente alguma coisa. Escolha uma ideia e leve-a para a vida real. Telefone àquela pessoa. Comece aquele projecto. Aprenda aquela habilidade. Vá conhecer aquele lugar. Faça uma coisa que anda a adiar há meses.
+
+E, por favor, não transforme este livro em mais uma coisa que comprou, leu pela metade e deixou ao lado da cama. Já há objectos suficientes nessa categoria.
+
+O título não é uma frase bonita para pôr na capa. É a pergunta que quero deixar consigo:
+
+**Caralho, eu estou vivo. Então porque é que estou a viver como se ainda estivesse à espera de começar?**
+
 
 ---
 
